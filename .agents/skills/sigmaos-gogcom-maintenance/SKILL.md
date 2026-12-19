@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gogcom-maintenance
-description: Maintain SigmaOS-gogcom (system): SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-gogcom (system): SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-gogcom Maintenance & Parity Skill
