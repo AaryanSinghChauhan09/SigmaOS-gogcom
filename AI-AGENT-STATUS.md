@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-gogcom
 - **Description:** SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~99 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): replace boilerplate Home with honest component summary (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
