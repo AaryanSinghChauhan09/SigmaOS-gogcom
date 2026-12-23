@@ -13,9 +13,7 @@ test.sh: syntax + metadata + isolated-HOME lifecycle checks
 ## Quick start
 
 ```sh
-cargo build --release
-cargo run --release --
-# or install: cargo install --path .
+bash test.sh
 ```
 
 ## What's next
@@ -26,10 +24,7 @@ cargo run --release --
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+bash test.sh
 ```
 
 ## Agent notes
