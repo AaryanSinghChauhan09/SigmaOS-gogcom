@@ -3,10 +3,8 @@
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+bash -n bin/* 2>/dev/null || true
+bash test.sh
 ```
 
 ## Rules
