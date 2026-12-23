@@ -3,7 +3,6 @@
 ## Build & Test
 
 ```sh
-bash -n bin/* 2>/dev/null || true
 bash test.sh
 ```
 
