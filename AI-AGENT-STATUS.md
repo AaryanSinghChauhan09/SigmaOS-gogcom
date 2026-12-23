@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-gogcom
 - **Description:** SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~100 LOC
+- **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
+- **Last commit:** docs: fix stale build instructions and generated docs (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
