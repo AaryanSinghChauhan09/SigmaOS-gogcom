@@ -1,10 +1,10 @@
 # SigmaOS-gogcom
 
-SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
+Integration for GOG.com launcher: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-gogcom` — SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-gogcom` — Integration for GOG.com launcher: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

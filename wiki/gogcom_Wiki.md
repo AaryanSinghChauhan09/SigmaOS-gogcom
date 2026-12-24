@@ -1,6 +1,6 @@
 # SigmaOS-gogcom Component Wiki
 
-SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
+Integration for GOG.com launcher: package management, config deployment, and CLI helpers.
 
 ## Overview
 

@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-gogcom` code, tests, manifests, or do
 |-------|-------|
 | **Name** | `SigmaOS-gogcom` |
 | **Kebab** | `gogcom` |
-| **Description** | SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for GOG.com launcher: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

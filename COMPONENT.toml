@@ -3,7 +3,7 @@ name = "SigmaOS-gogcom"
 tier = 2
 stability = "beta"
 language = "shell"
-description = "SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers."
+description = "Integration for GOG.com launcher: package management, config deployment, and CLI helpers."
 license = "GPL-3.0-or-later"
 upstream = []
 
